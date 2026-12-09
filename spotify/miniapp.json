@@ -1,1 +1,39 @@
-{"$schema":"./node_modules/@mentra/miniapp-cli/schema/miniapp.schema.json","description":"Spotify on your Even Realities G1: now playing, recently heard, and session facts, read from Spotify's official Web API.","entry":{"background":"background/index.js","ui":"ui/index.html"},"hardwareRequirements":[{"description":"Text display on the glasses","level":"REQUIRED","type":"DISPLAY"}],"icon":"icon.png","minHostVersion":"1.42.0","name":"Icarian Spotify","packageName":"com.icarian.spot","permissions":[{"description":"Playback is read from Spotify's official Web API; this permission is declared for Mentra loader compatibility.","type":"READ_NOTIFICATIONS"}],"sdkVersion":"3.1.1","type":"standard","version":"1.1.1"}
+{
+  "$schema": "./node_modules/@mentra/miniapp-cli/schema/miniapp.schema.json",
+  "description": "Spotify on your Even Realities G1: now playing, recently heard, and session facts, read from Spotify's official Web API.",
+  "entry": {
+    "background": "background/index.js",
+    "ui": "ui/index.html"
+  },
+  "hardwareRequirements": [
+    {
+      "description": "Text display on the glasses",
+      "level": "REQUIRED",
+      "type": "DISPLAY"
+    }
+  ],
+  "icon": "icon.png",
+  "minHostVersion": "1.42.0",
+  "name": "Icarian Spotify",
+  "packageName": "io.github.icariansaint.spot",
+  "permissions": [
+    {
+      "description": "Playback is read from Spotify's official Web API; this permission is declared for Mentra loader compatibility.",
+      "type": "READ_NOTIFICATIONS"
+    }
+  ],
+  "sdkVersion": "3.4.1",
+  "type": "standard",
+  "version": "1.2.0",
+  "bundle": {
+    "url": "io.github.icariansaint.spot-1.2.0-f7c8189a.zip",
+    "sha256": "f7c8189a05fb95bf0556cf6dd66d4b4f0b5c17567c3c8d836de063882ad50915"
+  },
+  "versions": [
+    {
+      "version": "1.2.0",
+      "url": "io.github.icariansaint.spot-1.2.0-f7c8189a.zip",
+      "sha256": "f7c8189a05fb95bf0556cf6dd66d4b4f0b5c17567c3c8d836de063882ad50915"
+    }
+  ]
+}
