@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/@mentra/miniapp-cli/schema/miniapp.schema.json",
-  "description": "Display probe for the Even Realities G1: reads the host's display capabilities handshake and tests scene-API image elements, risky glyphs, and the legacy text wall.",
+  "description": "Display probe for the Even Realities G1: reads the host's display capabilities handshake and tests scene-API image elements (v0.2.0: raw-base64 encoding), rect elements, risky glyphs, and the legacy text wall.",
   "entry": {
     "background": "background/index.js",
     "ui": "ui/index.html"
@@ -24,16 +24,16 @@
   ],
   "sdkVersion": "3.4.1",
   "type": "standard",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "bundle": {
-    "url": "io.github.icariansaint.probe-0.1.0-822c8bd1.zip",
-    "sha256": "822c8bd1dbced7cec81afa1fd6d248bd822e9685bd4e18590fdfcb3b3f353ec0"
+    "url": "io.github.icariansaint.probe-0.2.0-0c9fc02f.zip",
+    "sha256": "0c9fc02fa627082cad198887b91f2a50875eb653e9697b81729d6aab5d28c714"
   },
   "versions": [
     {
-      "version": "0.1.0",
-      "url": "io.github.icariansaint.probe-0.1.0-822c8bd1.zip",
-      "sha256": "822c8bd1dbced7cec81afa1fd6d248bd822e9685bd4e18590fdfcb3b3f353ec0"
+      "version": "0.2.0",
+      "url": "io.github.icariansaint.probe-0.2.0-0c9fc02f.zip",
+      "sha256": "0c9fc02fa627082cad198887b91f2a50875eb653e9697b81729d6aab5d28c714"
     }
   ]
 }
