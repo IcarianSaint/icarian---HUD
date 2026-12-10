@@ -1,0 +1,39 @@
+{
+  "$schema": "./node_modules/@mentra/miniapp-cli/schema/miniapp.schema.json",
+  "description": "Display probe for the Even Realities G1: reads the host's display capabilities handshake and tests scene-API image elements, risky glyphs, and the legacy text wall.",
+  "entry": {
+    "background": "background/index.js",
+    "ui": "ui/index.html"
+  },
+  "hardwareRequirements": [
+    {
+      "description": "Text display on the glasses",
+      "level": "REQUIRED",
+      "type": "DISPLAY"
+    }
+  ],
+  "icon": "icon.png",
+  "minHostVersion": "1.42.0",
+  "name": "Icarian Probe",
+  "packageName": "io.github.icariansaint.probe",
+  "permissions": [
+    {
+      "description": "Declared for Mentra loader compatibility, mirroring the other Icarian miniapps; the probe itself reads no notifications.",
+      "type": "READ_NOTIFICATIONS"
+    }
+  ],
+  "sdkVersion": "3.4.1",
+  "type": "standard",
+  "version": "0.1.0",
+  "bundle": {
+    "url": "io.github.icariansaint.probe-0.1.0-822c8bd1.zip",
+    "sha256": "822c8bd1dbced7cec81afa1fd6d248bd822e9685bd4e18590fdfcb3b3f353ec0"
+  },
+  "versions": [
+    {
+      "version": "0.1.0",
+      "url": "io.github.icariansaint.probe-0.1.0-822c8bd1.zip",
+      "sha256": "822c8bd1dbced7cec81afa1fd6d248bd822e9685bd4e18590fdfcb3b3f353ec0"
+    }
+  ]
+}
