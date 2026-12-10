@@ -24,12 +24,17 @@
   ],
   "sdkVersion": "3.4.1",
   "type": "standard",
-  "version": "1.3.1",
+  "version": "1.4.0",
   "bundle": {
-    "url": "io.github.icariansaint.spot-1.3.1-a2787a1f.zip",
-    "sha256": "a2787a1f7ed7a4ab1f81eff26223d53bd8b204bb095fc4713659b8506026db9c"
+    "url": "io.github.icariansaint.spot-1.4.0-686ed1e8.zip",
+    "sha256": "686ed1e8715836bd0e5ba7265329abd7ef1e08d8dbc8eeb91ba9d16335e034b1"
   },
   "versions": [
+    {
+      "version": "1.4.0",
+      "url": "io.github.icariansaint.spot-1.4.0-686ed1e8.zip",
+      "sha256": "686ed1e8715836bd0e5ba7265329abd7ef1e08d8dbc8eeb91ba9d16335e034b1"
+    },
     {
       "version": "1.3.1",
       "url": "io.github.icariansaint.spot-1.3.1-a2787a1f.zip",
