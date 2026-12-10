@@ -1,0 +1,34 @@
+{
+  "$schema": "./node_modules/@mentra/miniapp-cli/schema/miniapp.schema.json",
+  "description": "Morse Signal School on your Even Realities G1: Koch-method Morse training — copy transmissions by ear, key answers back on a precision phone key or the glasses temples. Fully local, no account, no network.",
+  "entry": {
+    "background": "background/index.js",
+    "ui": "ui/index.html"
+  },
+  "hardwareRequirements": [
+    {
+      "description": "Text display on the glasses",
+      "level": "REQUIRED",
+      "type": "DISPLAY"
+    }
+  ],
+  "icon": "icon.png",
+  "minHostVersion": "1.42.0",
+  "name": "Morse Signal School",
+  "packageName": "io.github.icariansaint.morse",
+  "permissions": [],
+  "sdkVersion": "3.4.1",
+  "type": "standard",
+  "version": "1.0.0",
+  "bundle": {
+    "url": "io.github.icariansaint.morse-1.0.0-c3d247b2.zip",
+    "sha256": "c3d247b2b5510849aa70faffe0f77484de31103ef77acb3a8de90d45718c0199"
+  },
+  "versions": [
+    {
+      "version": "1.0.0",
+      "url": "io.github.icariansaint.morse-1.0.0-c3d247b2.zip",
+      "sha256": "c3d247b2b5510849aa70faffe0f77484de31103ef77acb3a8de90d45718c0199"
+    }
+  ]
+}
