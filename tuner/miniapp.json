@@ -1,0 +1,40 @@
+{
+  "$schema": "./node_modules/@mentra/miniapp-cli/schema/miniapp.schema.json",
+  "description": "Icarian Tuner on your Even Realities G1: guitar tuner with the needle on your lenses — phone mic hears the string, glasses show note and cents. Standard, Drop D, half-step, and Open G presets, reference tones, temple controls. Fully local, no account, no network.",
+  "entry": {
+    "background": "background/index.js",
+    "ui": "ui/index.html"
+  },
+  "hardwareRequirements": [
+    {
+      "description": "Text display on the glasses",
+      "level": "REQUIRED",
+      "type": "DISPLAY"
+    }
+  ],
+  "icon": "icon.png",
+  "minHostVersion": "1.42.0",
+  "name": "Icarian Tuner",
+  "packageName": "io.github.icariansaint.tuner",
+  "permissions": [
+    {
+      "description": "Hear your guitar strings to show the tuning needle. Analysis stays on your phone; nothing is recorded. Reference tones work without it.",
+      "required": false,
+      "type": "MICROPHONE"
+    }
+  ],
+  "sdkVersion": "3.4.1",
+  "type": "standard",
+  "version": "1.0.0",
+  "bundle": {
+    "url": "io.github.icariansaint.tuner-1.0.0-abeda756.zip",
+    "sha256": "abeda756c7bee4ed247847fcf873e83a0c7094e0c64da3f136be33b7c4fe7627"
+  },
+  "versions": [
+    {
+      "version": "1.0.0",
+      "url": "io.github.icariansaint.tuner-1.0.0-abeda756.zip",
+      "sha256": "abeda756c7bee4ed247847fcf873e83a0c7094e0c64da3f136be33b7c4fe7627"
+    }
+  ]
+}
